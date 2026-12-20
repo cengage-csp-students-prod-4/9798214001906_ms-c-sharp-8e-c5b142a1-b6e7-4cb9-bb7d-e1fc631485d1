@@ -1,0 +1,5 @@
+<!--manual-->
+## Summary
+Create a GUI version of the War card game described in GameZone 1A and name it **WarCardGameGUI**. Let the user click a button to deal the cards, then make that button invisible and expose a Play button. Each time the user clicks Play, a pair of cards is revealed. To keep the `Frame` size reasonable, you might want to erase the output label’s contents every four hands or so.
+
+<img src="../assets/figure_8_37_gui.png" width="95%" alt="An application window with a title bar containing the text ‘War Card Game’, a ‘Play’ button with the label ‘Click to play a hand,’ to the left of it and three deals displayed below. Deal #1 shows the Computer with an 8 of hearts and the Player with a 4 of hearts, with scores Computer 2 and Player 0. Deal #2 shows the Computer with a 7 of hearts and the Player with a 9 of diamonds, with scores Computer 2 and Player 2. Deal #3 shows the Computer with a 6 of diamonds and the Player with a 10 of diamonds, with scores Computer 2 and Player 4.">
